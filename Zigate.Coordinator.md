@@ -103,11 +103,20 @@ Those endpoints, clusters, attributes, commands are references with their 'id' (
 
 #### Getters:
 
-* Get array of all devices / one device by address: `coordinator.devices` / `coordinator.device(0x1234);`
-* Get array of all endpoints / one endpoint by id: `device.endpoints` / `device.endpoint(0x0001);`
-* Get array of all clusters / one cluster by id: `endpoint.clusters` / `endpoint.cluster(0xff01);`
-* Get array of all attributes / one attribute by id: `cluster.attributes` / `cluster.attribute(0x0005);`
-* Get array of all commands / one command by id: `cluster.commands` / `cluster.command(0x0001);`
+* Get array of all devices `coordinator.devices`
+* Get one device by address: `coordinator.device(0x1234);`
+
+* Get array of all endpoints of a device: `device.endpoints`
+* Get one endpoint by id: `device.endpoint(0x0001)`
+
+* Get array of all clusters of an endpoint: `endpoint.clusters`
+* Get one cluster by id: `endpoint.cluster(0xff01)`
+
+* Get array of all attributes: `cluster.attributes` 
+* Get one attribute by id: `cluster.attribute(0x0005)`
+
+* Get array of all commands: `cluster.commands` 
+* Get one command by id: `cluster.command(0x0001);`
 
 ### devices: known models & auto-recognition:
 
@@ -117,7 +126,7 @@ When a device is included in the network, the coordinator may recognize the mode
 * actions, which are functions you can call (__work in progress__)
 * events, which may be fired (like 'button pushed', 'motion detected', ...)
 
-To get the list of device model currently supported, look in `devices` folder (one definition file per model).
+To get the list of device model currently supported, look in [the folder /devices](https://github.com/nouknouk/node-zigate/tree/master/devices) of the module (one definition file per model).
 
 #### getters:
 
