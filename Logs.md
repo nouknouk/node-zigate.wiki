@@ -1,6 +1,8 @@
 The logging system in node-zigate can work in conjunction with any logging system of your choice.
 
-# log levels: `trace`, `debug`, `info`, `warn`, `error`
+# log levels: 
+
+`trace`, `debug`, `info`, `warn`, `error`
 
 # setup the logs
 
