@@ -38,11 +38,11 @@ let coordinator = new Zigate.Coordinator({
     loadsavepath: './network_devices.json',
 });
 
-coordinator .start();
+coordinator.start();
 ```
 
 
-# (dis)connect to zigate key & start(stop) coordinator:
+# start & stop coordinator:
 
 `coordinator.start(port, options)`
 
