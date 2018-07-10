@@ -1,6 +1,4 @@
-# installation:
-
-## dependencies
+# dependencies
 
 This module depends on node module [serialport](https://github.com/node-serialport/node-serialport), which is based on a native module (compiled by node-gyp). Therefore, some build tools must be present on your machine, to make the installation successfull (please refer to the [installation documentation of serialport](https://github.com/node-serialport/node-serialport#installation-instructions))
 
