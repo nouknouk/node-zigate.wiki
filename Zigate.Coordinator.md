@@ -102,21 +102,33 @@ Those endpoints, clusters, attributes, commands are references with their 'id' (
 ```
 
 #### Getters:
+| get ... | code |
+| ------- | ---- |
+| array of all devices | `coordinator.devices` |
+| one device by address | `coordinator.device(0x1234)` |
+| array of all endpoints of a device | `device.endpoints` |
+| one endpoint by id | `device.endpoint(0x0001)` |
+| array of all clusters of an endpoint | `endpoint.clusters` |
+| one cluster by id | `endpoint.cluster(0xff01)` |
+| array of all attributes of a cluster | `cluster.attributes`  |
+| one attribute by id | `cluster.attribute(0x0005)` |
+| array of all commands of a cluster | `cluster.commands` |
+| one command by id | `cluster.command(0x0001);` |
+| array of all commands of a whole __device__  | `device.attributes` |
 
-* Get array of all devices `coordinator.devices`
-* Get one device by address: `coordinator.device(0x1234);`
+### common API of device / endpoints / clusters / attributes / commands objects:
 
-* Get array of all endpoints of a device: `device.endpoints`
-* Get one endpoint by id: `device.endpoint(0x0001)`
+| get ... | type | code |
+| ------- | ---- | ---- |
+| the unique id of the object (except devices) | Number | myobject.id |
+| the address of a device | Number | mydevice.address |
+| the hexadecimal id of the object | string | myobject.hex |
+| the type of the object | object | myobject.type |
+| the type of the object | object | myobject.type |
+| the parent device of an attribute / cluster / endpoint | object | myobject.device |
+| the parent endpoint of an attribute / cluster | object | myobject.endpoint |
+| the parent cluster of an attribute | object | myobject.cluster |
 
-* Get array of all clusters of an endpoint: `endpoint.clusters`
-* Get one cluster by id: `endpoint.cluster(0xff01)`
-
-* Get array of all attributes: `cluster.attributes` 
-* Get one attribute by id: `cluster.attribute(0x0005)`
-
-* Get array of all commands: `cluster.commands` 
-* Get one command by id: `cluster.command(0x0001);`
 
 ### devices: known models & auto-recognition:
 
