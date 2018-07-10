@@ -1,13 +1,11 @@
 # features:
 
-It:
-
 * uses the Zigate.Driver for low-level interaction with the zigate key.
 * exposes the availables devices, their endpoints / clusters / attributes and actions on them (get/set attribute's values, ...)
 * keeps a trace of the devices included in the network, for persistance on next run.
-* stores metadata related to zigbee devices' specifications: endpoints/clusters/attributes
-* provides a simple APIp to start/stop the inclusion mode (to include/Exclude a zigbee device in the Zigate's 
-* recognizes devices, and creates appropriate values, events, actions objects, to interact easily with the device.
+* stores metadata related to zigbee devices' specifications: endpoints/clusters/attributes.
+* provides a simple API to start/stop the inclusion mode (to include/Exclude a zigbee device in the Zigate's network.
+* recognises devices, and creates appropriate values, events, actions objects, to interact easily with the device.
 
 
 # instanciation:
@@ -20,26 +18,17 @@ let coordinator = new Zigate.Coordinator({
     // + all options available for the underlying Zigate.Driver instance
 });
 ```
-* `log` can be a string for predefined console logs like (`nolog`,`console`,`trace`,`debug`,`info`,`warn`,`error`)
+* `log` can be a string for console log's output: (`nolog`,`console`,`trace`,`debug`,`info`,`warn`,`error`)
   
   cf. [Logs](Logs) for more information.
 
-* `loadsavepath` is the path+filename where the persistent information about devices included in the network, their characteristics, etc... will be stored (in JSON format). Example: `'./zigate_network.json'`. __if no loadsavepath is provided, the informations will not be persisted, and auto-detection of devices types won't work__
+* `loadsavepath` is the path+filename where the persistent information about devices included in the network, their characteristics, etc... will be stored (in JSON format). Example: `'./zigate_network.json'`. 
+
+__if no loadsavepath is provided, the informations will not be persisted, and auto-detection of devices types won't work__
 
 # detect available Zigate ports:
 
 You can use the static function `Driver.guessZigatePorts()` (cf. [Zigate.Driver](Zigate.Driver))
-
-## sample use case:
-```
-Zigate = require('../');
-let coordinator = new Zigate.Coordinator({
-    log: 'console',
-    loadsavepath: './network_devices.json',
-});
-
-coordinator.start();
-```
 
 
 # start & stop coordinator:
@@ -54,6 +43,17 @@ The metohd `start()` return a promise, fullfilled when the connexion to the Ziga
 `coordinator.stop()`
 
 * returns a promise, fullfilled when the connexion to the Zigate has been closed (it is also fullfilled if the coordinator was not connected)
+
+## sample use case:
+```
+Zigate = require('../');
+let coordinator = new Zigate.Coordinator({
+    log: 'console',
+    loadsavepath: './network_devices.json',
+});
+
+coordinator.start();
+```
 
 # include a new zigbee device into the network
 
