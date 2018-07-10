@@ -1,11 +1,6 @@
 The logging system in node-zigate can work in conjunction with any logging system of your choice.
 
-# log levels:
-- `trace`
-- `debug`
-- `info`
-- `warn`
-- `error`
+# log levels: `trace`, `debug`, `info`, `warn`, `error`
 
 # setup the logs
 
@@ -28,6 +23,7 @@ let driver = new Zigate.Coordinator({
 ... where `myLogChoiceHere` can be:
 
 * one of the following predefined string:
+
   * `'nolog'`: no logs are produced at all (__this is the default__)
   * `'console'` or `'trace'`: all logs are written to the console
   * `'debug'`: only logs with level debug and above are written to the console
@@ -35,7 +31,9 @@ let driver = new Zigate.Coordinator({
   * `'warn'`: only logs with level warn and above are written to the console
   * `'error'`: only logs with level error are written to the console
 
-* any object having (all) the following methods: `trace()`, `debug()`, `info()`, `warn()`, `error()`. Example:
+* any object having (all) the following methods: `trace()`, `debug()`, `info()`, `warn()`, `error()`. 
+
+Example:
 ```
 let driver = new Zigate.Driver({
     log: {
@@ -46,6 +44,7 @@ let driver = new Zigate.Driver({
         error: () => { console.error.bind(console, '[ERROR '+((new Date()).getTime())+'] ', arguments); },
     }
 });
+```
 
 * any object having a method `getLogger(mystringLoggerName)` which returns itself an object with methods `trace()`, `debug()`, `info()`, `warn()`, `error()` 
 
