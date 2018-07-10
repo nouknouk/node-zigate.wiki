@@ -65,10 +65,10 @@ coordinator.start();
 
 # coordinator attributes & functions:
 
-`coordinator.log`: the logging system 
-`coordinator.status`: a status string (`stopped`, `starting`, `started` or `stopping`)
-`coordinator.devices`: an array of all zigbee device objects registered in the coordinator.
-`coordinator.device(0x1234)`: returns the device with network address 0x1234 or `null` if none exist.
+* `coordinator.log`: the logging system 
+* `coordinator.status`: a status string (`stopped`, `starting`, `started` or `stopping`)
+* `coordinator.devices`: an array of all zigbee device objects registered in the coordinator.
+* `coordinator.device(0x1234)`: returns the device with network address 0x1234 (or `null` if none exist).
 
 # Devices & related data:
 
