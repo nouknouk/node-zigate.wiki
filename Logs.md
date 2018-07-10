@@ -55,3 +55,9 @@ let driver = new Zigate.Driver({
 
 This is usefull if (like me) you use the module [log4js-nested](https://github.com/alekzonder/log4js-nested)
 
+# pretty logging
+
+* an extensive usage of the 'util.inspect()' feature is done, to expose usefull information when logging an object (driver commands, responses, coordinator devices & sub-components: clusters, attributes, values, ...)
+
+* the npm module colors is used to colorize the output
+
