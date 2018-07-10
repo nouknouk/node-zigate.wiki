@@ -15,11 +15,11 @@ For the moment, only the USB (aka. USB-TTL) version is supported (the WiFi versi
 
 This project is composed of two main parts, representing two levels of abstraction of the Zigate key:
 
-* The `Zigate.Driver` is a 'lower level' abstraction of the Zigate key. It interacts with the key through the USB port:
+* The [Zigate.Driver](Zigate.Driver) is a 'lower level' abstraction of the Zigate key. It interacts with the key through the USB port:
   * it can send **[commands](https://github.com/nouknouk/node-zigate/tree/master/src/driver/commands)** (`devices_list`, `permit_join`, `attribute_write`, etc.)
   * it can receive **[responses](https://github.com/nouknouk/node-zigate/tree/master/src/driver/responses)** which are either related to a previous command sent (`devices_list`,`attribute_write`, ...) or 'spontaneous' notifications (`attribute_report`, etc.)
 
-* The `Zigate.Coordinator`, an higher abstraction on top of the Zigate.Driver ; it uses internally the Zigate.Driver to communicate with the Zigate key, and provides additionnal features:
+* The [Zigate.Coordinator](Zigate.Coordinator) is an higher abstraction on top of the Zigate.Driver ; it uses internally the Zigate.Driver to communicate with the Zigate key, and provides additionnal features:
   * expose the availables devices, their endpoints / clusters / attributes and actions on them (get/set attribute's values, ...)
   * it keeps a trace of the devices included in the network, for persistance on next run.
   * it stores metadata related to zigbee devices' specifications: endpoints/clusters/attributes
