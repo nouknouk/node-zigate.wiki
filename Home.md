@@ -24,5 +24,8 @@ This project is composed of two main parts, representing two levels of abstracti
   * it provides a simple APIp to start/stop the inclusion mode (to include/Exclude a zigbee device in the Zigate's network)
   * it recognizes devices, and creates appropriate values, events, actions objects, to interact easily with the device.
 
+## ready ? go !
+
+Let's move forward to the page [getting started](https://github.com/nouknouk/node-zigate/wiki/Getting-started-(install)).
 
 
