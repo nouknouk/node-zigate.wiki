@@ -28,6 +28,6 @@ This project is composed of two main parts, representing two levels of abstracti
 
 ## ready ? go !
 
-Let's move forward to the page [getting started](https://github.com/nouknouk/node-zigate/wiki/Getting-started-(install)).
+Let's start with the [installation of the module](https://github.com/nouknouk/node-zigate/wiki/Installation).
 
 
