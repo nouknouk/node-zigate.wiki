@@ -61,3 +61,7 @@ This is usefull if (like me) you use the module [log4js-nested](https://github.c
 
 * the npm module colors is used to colorize the output
 
+Resulting log look like:
+
+![sample_logs](https://github.com/nouknouk/node-zigate/wiki/images/zigate-logs.png)
+
