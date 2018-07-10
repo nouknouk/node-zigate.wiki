@@ -175,15 +175,29 @@ coordinator.on('start' function() { /* do something */ })
 
 #### by Coordinator:
 
-`starting`, `started`, `stop`, `reset`, `error`, `inclusion_start`, `inclusion_stop`, `device_add`, `device_remove`, `endpoint_add`, `attribute_add`, `attribute_change`, `command_add`, `action_exec`, `event_fire`
+* coordinator status: `starting`, `started`, `stop`, `reset`, `error`, 
+* inclusion status: `inclusion_start`, `inclusion_stop`, 
+* `device_add`, `device_remove`, 
+* `endpoint_add`, 
+* `attribute_add`, `attribute_change`
+* `command_add`, 
+* `action_exec`, 
+* `event_fire`
 
 #### by a device:
 
-`endpoint_add`, `cluster_add`, `attribute_add`, `attribute_change`, `command_add`, `value_add`, `value_remove`, `value_changed`, `action_add`, `action_remove`, `action_exec`, `event_add`, `event_remove`, `device_remove`
+* `endpoint_add`, 
+* `cluster_add`, 
+* `attribute_add`, `attribute_change`, 
+* `command_add`, 
+* `value_add`, `value_remove`, `value_changed`, 
+* `action_add`, `action_remove`, `action_exec`, 
+* `event_add`, `event_remove`, 
+* `device_remove`
 
 #### by a value:
 
-`value_changed`
+`value_change`
 
 
 #### by an attribute:
